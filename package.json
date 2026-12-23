@@ -38,6 +38,6 @@
   "main": "./template/publish.js",
   "dependencies": {
     "moment": "^2.30.1",
-    "sanitize-html": "^2.17.7"
+    "sanitize-html": "^2.19.0"
   }
 }
