@@ -253,7 +253,6 @@ module.exports = function ( grunt ) {
 			_.each( list.themes, function ( entry ) {
 
 				toRun.push( "swatch" + entry.name );
-				console.log(entry.name);
 				grunt.registerTask( "swatch" + entry.name, _.partial( applyTheme, grunt, entry ) );
 
 				var key = "template/static/styles/site." + entry.name.toLowerCase() + ".css";
